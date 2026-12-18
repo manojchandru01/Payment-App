@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_rounded_card"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <ImageView
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/ic_scan"
+        app:tint="@color/primary_indigo" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/security_pin_title"
+        android:textColor="@color/text_primary"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvPinSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Authorizing payment of $0.00"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp" />
+
+    <!-- 4 PIN Dots -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="24dp"
+        android:orientation="horizontal">
+
+        <View
+            android:id="@+id/dot1"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginHorizontal="8dp"
+            android:background="@drawable/bg_pin_dot_off" />
+
+        <View
+            android:id="@+id/dot2"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginHorizontal="8dp"
+            android:background="@drawable/bg_pin_dot_off" />
+
+        <View
+            android:id="@+id/dot3"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginHorizontal="8dp"
+            android:background="@drawable/bg_pin_dot_off" />
+
+        <View
+            android:id="@+id/dot4"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginHorizontal="8dp"
+            android:background="@drawable/bg_pin_dot_off" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvPinError"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:text="Incorrect PIN (Default Demo PIN is 1234)"
+        android:textColor="@color/accent_coral"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <!-- Keypad Grid -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:alignmentMode="alignMargins"
+        android:columnCount="3"
+        android:rowCount="4"
+        android:useDefaultMargins="true">
+
+        <!-- Digits 1 to 9 -->
+        <TextView android:id="@+id/btnKey1" style="@style/PinKeyStyle" android:text="1" />
+        <TextView android:id="@+id/btnKey2" style="@style/PinKeyStyle" android:text="2" />
+        <TextView android:id="@+id/btnKey3" style="@style/PinKeyStyle" android:text="3" />
+
+        <TextView android:id="@+id/btnKey4" style="@style/PinKeyStyle" android:text="4" />
+        <TextView android:id="@+id/btnKey5" style="@style/PinKeyStyle" android:text="5" />
+        <TextView android:id="@+id/btnKey6" style="@style/PinKeyStyle" android:text="6" />
+
+        <TextView android:id="@+id/btnKey7" style="@style/PinKeyStyle" android:text="7" />
+        <TextView android:id="@+id/btnKey8" style="@style/PinKeyStyle" android:text="8" />
+        <TextView android:id="@+id/btnKey9" style="@style/PinKeyStyle" android:text="9" />
+
+        <View android:layout_width="0dp" android:layout_height="60dp" android:layout_columnWeight="1" />
+        <TextView android:id="@+id/btnKey0" style="@style/PinKeyStyle" android:text="0" />
+        <ImageView
+            android:id="@+id/btnKeyBackspace"
+            style="@style/PinKeyStyle"
+            android:padding="16dp"
+            android:src="@drawable/ic_backspace"
+            app:tint="@color/text_primary" />
+    </GridLayout>
+
+</LinearLayout>
