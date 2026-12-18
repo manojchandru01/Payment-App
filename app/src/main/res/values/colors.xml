@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- PayPulse Brand Palette -->
+    <color name="primary_indigo">#6366F1</color>
+    <color name="primary_dark_indigo">#4F46E5</color>
+    <color name="accent_emerald">#10B981</color>
+    <color name="accent_light_emerald">#D1FAE5</color>
+    <color name="accent_coral">#EF4444</color>
+    <color name="accent_light_coral">#FEE2E2</color>
+    <color name="accent_amber">#F59E0B</color>
+
+    <!-- Backgrounds & Containers -->
+    <color name="bg_dark">#0F172A</color>
+    <color name="bg_dark_card">#1E293B</color>
+    <color name="bg_light">#F8FAFC</color>
+    <color name="bg_card_white">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="text_light">#F1F5F9</color>
+
+    <!-- Card Gradients -->
+    <color name="card_gradient_1_start">#6366F1</color>
+    <color name="card_gradient_1_end">#8B5CF6</color>
+    <color name="card_gradient_2_start">#0EA5E9</color>
+    <color name="card_gradient_2_end">#2563EB</color>
+    <color name="card_gradient_3_start">#10B981</color>
+    <color name="card_gradient_3_end">#059669</color>
+</resources>

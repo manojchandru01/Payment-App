@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">PayPulse</string>
+    <string name="title_home">Home</string>
+    <string name="title_history">History</string>
+    <string name="title_scan">Scan QR</string>
+    <string name="title_cards">Cards</string>
+    <string name="title_receive">Receive</string>
+    <string name="send_money">Send</string>
+    <string name="request_money">Receive</string>
+    <string name="add_funds">Add Funds</string>
+    <string name="wallet_balance">Total Wallet Balance</string>
+    <string name="recent_contacts">Quick Pay Contacts</string>
+    <string name="recent_transactions">Recent Activity</string>
+    <string name="view_all">View All</string>
+    <string name="search_transactions">Search payments or recipients…</string>
+    <string name="security_pin_title">Enter Security PIN</string>
+    <string name="security_pin_subtitle">Enter your 4-digit PIN to authorize payment</string>
+    <string name="payment_successful">Payment Successful!</string>
+    <string name="transaction_id">Txn ID</string>
+</resources>
