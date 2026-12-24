@@ -1,19 +1,31 @@
-# Gradle files
-.gradle/
-build/
-app/build/
+# Signing keys & secrets (CRITICAL - NEVER commit these!)
+*.jks
+*.keystore
+keystore.properties
+.env
+*.env
+google-services.json
 
-# Local configuration (SDK path, etc.)
+# Local machine & IDE configs
 local.properties
-
-# Android Studio / IntelliJ IDEA files
 .idea/
 *.iml
-
-# Log and OS files
-*.log
 .DS_Store
 Thumbs.db
+
+# Build outputs & Gradle cache
+.gradle/
+.kotlin/
+build/
+app/build/
 captures/
 .externalNativeBuild/
 .cxx/
+*.hprof
+
+# Binaries & logs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.log

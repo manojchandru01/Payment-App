@@ -17,4 +17,13 @@
     <string name="security_pin_subtitle">Enter your 4-digit PIN to authorize payment</string>
     <string name="payment_successful">Payment Successful!</string>
     <string name="transaction_id">Txn ID</string>
+
+    <!-- App Identity, Authorship & Ownership -->
+    <string name="app_version">v1.0.0</string>
+    <string name="title_about">About</string>
+    <string name="author_name">Manoj Kumar C</string>
+    <string name="app_ownership">Developed &amp; Owned by Manoj Kumar C</string>
+    <string name="app_ownership_label">Developed &amp; Owned by: Manoj Kumar C</string>
+    <string name="app_copyright">© 2026 Manoj Kumar C. All rights reserved.</string>
+    <string name="app_github_url">https://github.com/manojchandru01</string>
 </resources>

@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.paypulse.app'
+    namespace 'com.manojkumar.paypulse'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.paypulse.app"
+        applicationId "com.manojkumar.paypulse"
         minSdk 26
         targetSdk 34
         versionCode 1
